@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300">
+  <defs><style>@import url('https://fonts.googleapis.com/css2?family=Karla:wght@700;800');</style></defs>
+  <rect width="800" height="300" fill="#fafafa"/>
+  <text x="400" y="160" text-anchor="middle" dominant-baseline="central" 
+        font-family="Karla, sans-serif" font-weight="800" font-size="72" 
+        fill="#1a1a2e" letter-spacing="-2">
+    STACKMIND
+  </text>
+  <circle cx="600" cy="230" r="8" fill="#596cf3"/>
+</svg>
