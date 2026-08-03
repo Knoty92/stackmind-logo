@@ -1,166 +1,72 @@
 <!DOCTYPE html><html lang="cs"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
-<title>StackMind Logo — 30 font variant</title>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,700;14..32,800;14..32,900" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,500;9..40,700" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700;800" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@500;700" rel="stylesheet">
+<title>StackMind Logo</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700;800" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,700;14..32,800" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,700" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@700;800" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@700;800" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@700" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{background:#f8f9fc;font-family:Inter,system-ui,sans-serif;padding:32px 20px;color:#1a1a2e}
-h1{text-align:center;font-size:28px;font-weight:800;letter-spacing:-1px}
-.sub{text-align:center;color:#667085;margin:6px 0 36px;font-size:15px}
-.grid{max-width:960px;margin:0 auto;display:flex;flex-direction:column;gap:20px}
-
-.card{background:#fff;border-radius:14px;padding:24px;box-shadow:0 1px 4px rgba(0,0,0,.05);border:1px solid #eef0f5}
-.card-top{display:flex;justify-content:space-between;align-items:flex-start}
-.card-top h3{font-size:14px;font-weight:700}
-.card-top .tag{font-size:11px;background:#eef0ff;color:#596cf3;padding:2px 8px;border-radius:4px;font-weight:600;letter-spacing:.5px;text-transform:uppercase}
-
-/* Light / Dark previews side by side */
-.previews{display:flex;gap:12px;margin-top:16px}
-.preview{flex:1;border-radius:10px;padding:28px 20px;display:flex;align-items:center;justify-content:center;min-height:90px;position:relative}
-.preview.light{background:#f9fafc}
-.preview.dark{background:#1a1a2e}
-
-/* Logo styles */
-.logo{display:flex;align-items:baseline;gap:0}
-.logo .text{font-style:normal;line-height:1;white-space:nowrap}
-.logo .dot{margin-left:2px;flex-shrink:0}
-
-/* Weight/style variants within each card */
-.variants-row{display:flex;flex-direction:column;gap:18px;margin-top:18px}
-.variant-group{display:flex;flex-direction:column;gap:4px}
-.variant-group .vg-label{font-size:11px;color:#999;text-transform:uppercase;letter-spacing:.5px;margin-bottom:2px}
-.vg-items{display:flex;flex-wrap:wrap;gap:8px}
-.vg-item{background:#f8f9fc;border:1px solid #eef0f5;border-radius:8px;padding:10px 16px;display:flex;align-items:center;justify-content:center}
-.vg-item img{height:28px}
+body{background:#f8f9fc;font-family:Inter,system-ui,sans-serif;padding:40px 24px;color:#1a1a2e}
+h1{text-align:center;font-size:28px;font-weight:800;letter-spacing:-1px;margin-bottom:36px}
+.grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(460px,1fr));gap:16px}
+.card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.05);border:1px solid #eef0f5}
+.card-header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:#fafbfd;border-bottom:1px solid #eef0f5}
+.card-header h3{font-size:14px;font-weight:700;font-style:normal}
+.card-header span{font-size:11px;background:#eef0ff;color:#596cf3;padding:2px 8px;border-radius:4px;font-weight:600}
+.row{display:flex}
+.row>div{flex:1;display:flex;align-items:center;justify-content:center;padding:32px 20px;min-height:100px}
+.row .light{background:#fafbfd}
+.row .dark{background:#1a1a2e}
+.logo{display:flex;align-items:baseline;white-space:nowrap}
+.dark .logo{color:#fff}
 .footer{text-align:center;margin-top:48px;color:#aaa;font-size:13px}
-
-/* Pixel original section */
-.pixel-section{margin-top:40px}
-.pixel-section h2{font-size:20px;margin-bottom:16px}
-.pixel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
-.pixel-card{background:#fff;border-radius:10px;padding:16px;border:1px solid #eef0f5;text-align:center}
-.pixel-card img{max-width:100%;height:40px}
-.pixel-card .name{font-size:12px;color:#888;margin-top:6px}
 </style></head><body>
-<h1>StackMind Logo — varianty</h1>
-<p class="sub">Žádná kurzíva · primární modrá #596cf3 · dot na konci · stack vizuál zachován</p>
+<h1>StackMind Logo — 10 fontů</h1>
 <div class="grid">
-<div class="card">
-  <div class="card-top"><h3>Space Grotesk</h3><span class="tag">geometric modern</span></div>
-  <div class="previews">
-    <div class="preview light">
-      <div class="logo">
-<div style="display:flex;align-items:baseline"><span style="font-family:'Space Grotesk', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Space Grotesk', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Space Grotesk', sans-serif;font-weight:500;font-size:50px;letter-spacing:2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;flex-direction:column;align-items:flex-start;line-height:.9;gap:0">
-            <span style="font-family:'Space Grotesk', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">stack</span>
-            <span style="font-family:'Space Grotesk', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">mind</span>
-            </div></div></div><div class="preview dark">
-      <div class="logo"><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Space Grotesk', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Space Grotesk', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div></div></div></div></div>
-<div class="card">
-  <div class="card-top"><h3>Syne</h3><span class="tag">expressive bold</span></div>
-  <div class="previews">
-    <div class="preview light">
-      <div class="logo">
-<div style="display:flex;align-items:baseline"><span style="font-family:'Syne', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Syne', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Syne', sans-serif;font-weight:500;font-size:50px;letter-spacing:2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;flex-direction:column;align-items:flex-start;line-height:.9;gap:0">
-            <span style="font-family:'Syne', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">stack</span>
-            <span style="font-family:'Syne', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">mind</span>
-            </div></div></div><div class="preview dark">
-      <div class="logo"><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Syne', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Syne', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div></div></div></div></div>
-<div class="card">
-  <div class="card-top"><h3>Inter</h3><span class="tag">clean pro</span></div>
-  <div class="previews">
-    <div class="preview light">
-      <div class="logo">
-<div style="display:flex;align-items:baseline"><span style="font-family:'Inter', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Inter', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Inter', sans-serif;font-weight:500;font-size:50px;letter-spacing:2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;flex-direction:column;align-items:flex-start;line-height:.9;gap:0">
-            <span style="font-family:'Inter', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">stack</span>
-            <span style="font-family:'Inter', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">mind</span>
-            </div></div></div><div class="preview dark">
-      <div class="logo"><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Inter', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Inter', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div></div></div></div></div>
-<div class="card">
-  <div class="card-top"><h3>DM Sans</h3><span class="tag">playful geo</span></div>
-  <div class="previews">
-    <div class="preview light">
-      <div class="logo">
-<div style="display:flex;align-items:baseline"><span style="font-family:'DM Sans', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'DM Sans', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'DM Sans', sans-serif;font-weight:500;font-size:50px;letter-spacing:2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;flex-direction:column;align-items:flex-start;line-height:.9;gap:0">
-            <span style="font-family:'DM Sans', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">stack</span>
-            <span style="font-family:'DM Sans', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">mind</span>
-            </div></div></div><div class="preview dark">
-      <div class="logo"><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'DM Sans', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'DM Sans', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div></div></div></div></div>
-<div class="card">
-  <div class="card-top"><h3>Sora</h3><span class="tag">elegant round</span></div>
-  <div class="previews">
-    <div class="preview light">
-      <div class="logo">
-<div style="display:flex;align-items:baseline"><span style="font-family:'Sora', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Sora', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Sora', sans-serif;font-weight:500;font-size:50px;letter-spacing:2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;flex-direction:column;align-items:flex-start;line-height:.9;gap:0">
-            <span style="font-family:'Sora', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">stack</span>
-            <span style="font-family:'Sora', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">mind</span>
-            </div></div></div><div class="preview dark">
-      <div class="logo"><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Sora', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Sora', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div></div></div></div></div>
-<div class="card">
-  <div class="card-top"><h3>Plus Jakarta Sans</h3><span class="tag">balanced modern</span></div>
-  <div class="previews">
-    <div class="preview light">
-      <div class="logo">
-<div style="display:flex;align-items:baseline"><span style="font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Plus Jakarta Sans', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Plus Jakarta Sans', sans-serif;font-weight:500;font-size:50px;letter-spacing:2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;flex-direction:column;align-items:flex-start;line-height:.9;gap:0">
-            <span style="font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">stack</span>
-            <span style="font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">mind</span>
-            </div></div></div><div class="preview dark">
-      <div class="logo"><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Plus Jakarta Sans', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div></div></div></div></div>
-<div class="card">
-  <div class="card-top"><h3>Manrope</h3><span class="tag">geo variable</span></div>
-  <div class="previews">
-    <div class="preview light">
-      <div class="logo">
-<div style="display:flex;align-items:baseline"><span style="font-family:'Manrope', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Manrope', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Manrope', sans-serif;font-weight:500;font-size:50px;letter-spacing:2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;flex-direction:column;align-items:flex-start;line-height:.9;gap:0">
-            <span style="font-family:'Manrope', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">stack</span>
-            <span style="font-family:'Manrope', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">mind</span>
-            </div></div></div><div class="preview dark">
-      <div class="logo"><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Manrope', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Manrope', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div></div></div></div></div>
-<div class="card">
-  <div class="card-top"><h3>Outfit</h3><span class="tag">clean minimal</span></div>
-  <div class="previews">
-    <div class="preview light">
-      <div class="logo">
-<div style="display:flex;align-items:baseline"><span style="font-family:'Outfit', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Outfit', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Outfit', sans-serif;font-weight:500;font-size:50px;letter-spacing:2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;flex-direction:column;align-items:flex-start;line-height:.9;gap:0">
-            <span style="font-family:'Outfit', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">stack</span>
-            <span style="font-family:'Outfit', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">mind</span>
-            </div></div></div><div class="preview dark">
-      <div class="logo"><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Outfit', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Outfit', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div></div></div></div></div>
-<div class="card">
-  <div class="card-top"><h3>Schibsted Grotesk</h3><span class="tag">strong character</span></div>
-  <div class="previews">
-    <div class="preview light">
-      <div class="logo">
-<div style="display:flex;align-items:baseline"><span style="font-family:'Schibsted Grotesk', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Schibsted Grotesk', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Schibsted Grotesk', sans-serif;font-weight:500;font-size:50px;letter-spacing:2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;flex-direction:column;align-items:flex-start;line-height:.9;gap:0">
-            <span style="font-family:'Schibsted Grotesk', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">stack</span>
-            <span style="font-family:'Schibsted Grotesk', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">mind</span>
-            </div></div></div><div class="preview dark">
-      <div class="logo"><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Schibsted Grotesk', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Schibsted Grotesk', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div></div></div></div></div>
-<div class="card">
-  <div class="card-top"><h3>Geist Mono</h3><span class="tag">dev monospace</span></div>
-  <div class="previews">
-    <div class="preview light">
-      <div class="logo">
-<div style="display:flex;align-items:baseline"><span style="font-family:'Geist Mono', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Geist Mono', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline"><span style="font-family:'Geist Mono', sans-serif;font-weight:500;font-size:50px;letter-spacing:2px;color:#1a1a2e;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;flex-direction:column;align-items:flex-start;line-height:.9;gap:0">
-            <span style="font-family:'Geist Mono', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">stack</span>
-            <span style="font-family:'Geist Mono', sans-serif;font-weight:700;font-size:42px;letter-spacing:-1px;color:#1a1a2e;font-style:normal">mind</span>
-            </div></div></div><div class="preview dark">
-      <div class="logo"><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Geist Mono', sans-serif;font-weight:700;font-size:56px;letter-spacing:-1.5px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div><div style="display:flex;align-items:baseline;margin-right:24px"><span style="font-family:'Geist Mono', sans-serif;font-weight:800;font-size:60px;letter-spacing:-2px;color:#fff;font-style:normal">stackmind</span><svg width="20" height="20" viewBox="0 0 20 20" style="margin-left:1px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg></div></div></div></div></div>
-</div>
+"""
 
-<div class="pixel-section"><h2>Pixel geometrie (původní styl) — modrá tečka</h2><div class="pixel-grid"><div class="pixel-card"><a href="variants/v1-bold-blue-dot.svg" target="_blank"><img src="variants/v1-bold-blue-dot.svg" alt="Bold + modrá"></a><div class="name">Bold + modrá</div></div>
-<div class="pixel-card"><a href="variants/v3-ultrabold-blue-dot.svg" target="_blank"><img src="variants/v3-ultrabold-blue-dot.svg" alt="Ultra bold + modrá"></a><div class="name">Ultra bold + modrá</div></div>
-<div class="pixel-card"><a href="variants/v4-original-blue-dot.svg" target="_blank"><img src="variants/v4-original-blue-dot.svg" alt="Původní tenké + modrá"></a><div class="name">Původní tenké + modrá</div></div>
-<div class="pixel-card"><a href="variants/v5-gradient-blue-dot.svg" target="_blank"><img src="variants/v5-gradient-blue-dot.svg" alt="Gradientní tečka"></a><div class="name">Gradientní tečka</div></div>
-<div class="pixel-card"><a href="variants/v6-glow-blue-dot.svg" target="_blank"><img src="variants/v6-glow-blue-dot.svg" alt="Zářící tečka"></a><div class="name">Zářící tečka</div></div>
-<div class="pixel-card"><a href="variants/v7-monochrome-bold.svg" target="_blank"><img src="variants/v7-monochrome-bold.svg" alt="Monochrome bold"></a><div class="name">Monochrome bold</div></div>
-<div class="pixel-card"><a href="variants/v9-bold-indigo-blue-dot.svg" target="_blank"><img src="variants/v9-bold-indigo-blue-dot.svg" alt="Indigo varianta"></a><div class="name">Indigo varianta</div></div>
-<div class="pixel-card"><a href="variants/v10-bold-cyan-dot.svg" target="_blank"><img src="variants/v10-bold-cyan-dot.svg" alt="Cyan varianta"></a><div class="name">Cyan varianta</div></div>
-</div></div><p class="footer">StackMind © 2026 · Logo by Kimi</p></body></html>
+fonts = [
+    ("Space Grotesk","'Space Grotesk', sans-serif","geometric dev",700,80),
+    ("Syne","'Syne', sans-serif","expressive bold",800,84),
+    ("Inter","'Inter', sans-serif","clean standard",800,76),
+    ("DM Sans","'DM Sans', sans-serif","playful geo",700,82),
+    ("Sora","'Sora', sans-serif","elegant round",700,78),
+    ("Plus Jakarta Sans","'Plus Jakarta Sans', sans-serif","balanced",700,80),
+    ("Manrope","'Manrope', sans-serif","geo modern",800,82),
+    ("Outfit","'Outfit', sans-serif","minimal clean",700,82),
+    ("Schibsted Grotesk","'Schibsted Grotesk', sans-serif","strong char",800,80),
+    ("Geist Mono","'Geist Mono', monospace","dev code",700,64),
+]
+
+for name, css, tag, weight, size in fonts:
+    html += f"""<div class="card">
+  <div class="card-header"><h3 style="font-family:{css};font-weight:{weight}">{name}</h3><span>{tag}</span></div>
+  <div class="row">
+    <div class="light">
+      <div class="logo">
+        <span style="font-family:{css};font-weight:{weight};font-size:{size}px;letter-spacing:-2px;color:#1a1a2e;font-style:normal;line-height:1">stackmind</span>
+        <svg width="{size//4}" height="{size//4}" viewBox="0 0 20 20" style="margin-left:2px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+    <div class="dark">
+      <div class="logo">
+        <span style="font-family:{css};font-weight:{weight};font-size:{size}px;letter-spacing:-2px;color:#fff;font-style:normal;line-height:1">stackmind</span>
+        <svg width="{size//4}" height="{size//4}" viewBox="0 0 20 20" style="margin-left:2px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+  </div>
+</div>
+"""
+
+html += '</div><p class="footer">StackMind © 2026</p></body></html>'
+
+with open('index.html', 'w') as f:
+    f.write(html)
+print("Clean index.html written")
+PYEOF
