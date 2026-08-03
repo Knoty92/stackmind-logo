@@ -13,60 +13,292 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{background:#f8f9fc;font-family:Inter,system-ui,sans-serif;padding:40px 24px;color:#1a1a2e}
-h1{text-align:center;font-size:28px;font-weight:800;letter-spacing:-1px;margin-bottom:36px}
+h1{text-align:center;font-size:28px;font-weight:800;letter-spacing:-1px;margin-bottom:6px}
+.sub{text-align:center;color:#667085;font-size:14px;margin-bottom:36px}
 .grid{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(460px,1fr));gap:16px}
-.card{background:#fff;border-radius:12px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.05);border:1px solid #eef0f5}
-.card-header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:#fafbfd;border-bottom:1px solid #eef0f5}
-.card-header h3{font-size:14px;font-weight:700;font-style:normal}
-.card-header span{font-size:11px;background:#eef0ff;color:#596cf3;padding:2px 8px;border-radius:4px;font-weight:600}
-.row{display:flex}
-.row>div{flex:1;display:flex;align-items:center;justify-content:center;padding:32px 20px;min-height:100px}
-.row .light{background:#fafbfd}
-.row .dark{background:#1a1a2e}
-.logo{display:flex;align-items:baseline;white-space:nowrap}
-.dark .logo{color:#fff}
+.card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 1px 4px rgba(0,0,0,.05);border:1px solid #eef0f5}
+.card-head{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid #eef0f5}
+.card-head .name{font-size:14px;font-weight:700;font-style:normal}
+.card-head .tag{font-size:11px;background:#eef0ff;color:#596cf3;padding:2px 8px;border-radius:4px;font-weight:600;text-transform:uppercase}
+.preview-row{display:flex}
+.preview{flex:1;display:flex;align-items:center;justify-content:center;padding:32px 24px;min-height:110px}
+.preview.light{background:#fafbfd}
+.preview.dark{background:#1a1a2e}
+.logo{display:flex;align-items:center;gap:12px;white-space:nowrap}
+.logo .stack-icon svg{display:block}
 .footer{text-align:center;margin-top:48px;color:#aaa;font-size:13px}
 </style></head><body>
 <h1>StackMind Logo — 10 fontů</h1>
+<p class="sub">Kompozice: [stack] text · blue dot — light &amp; dark</p>
 <div class="grid">
-"""
-
-fonts = [
-    ("Space Grotesk","'Space Grotesk', sans-serif","geometric dev",700,80),
-    ("Syne","'Syne', sans-serif","expressive bold",800,84),
-    ("Inter","'Inter', sans-serif","clean standard",800,76),
-    ("DM Sans","'DM Sans', sans-serif","playful geo",700,82),
-    ("Sora","'Sora', sans-serif","elegant round",700,78),
-    ("Plus Jakarta Sans","'Plus Jakarta Sans', sans-serif","balanced",700,80),
-    ("Manrope","'Manrope', sans-serif","geo modern",800,82),
-    ("Outfit","'Outfit', sans-serif","minimal clean",700,82),
-    ("Schibsted Grotesk","'Schibsted Grotesk', sans-serif","strong char",800,80),
-    ("Geist Mono","'Geist Mono', monospace","dev code",700,64),
-]
-
-for name, css, tag, weight, size in fonts:
-    html += f"""<div class="card">
-  <div class="card-header"><h3 style="font-family:{css};font-weight:{weight}">{name}</h3><span>{tag}</span></div>
-  <div class="row">
-    <div class="light">
+<div class="card">
+  <div class="card-head"><span class="name" style="font-family:'Space Grotesk', sans-serif;font-weight:700">Space Grotesk</span><span class="tag">geometric dev</span></div>
+  <div class="preview-row">
+    <div class="preview light">
       <div class="logo">
-        <span style="font-family:{css};font-weight:{weight};font-size:{size}px;letter-spacing:-2px;color:#1a1a2e;font-style:normal;line-height:1">stackmind</span>
-        <svg width="{size//4}" height="{size//4}" viewBox="0 0 20 20" style="margin-left:2px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Space Grotesk', sans-serif;font-weight:700;font-size:72px;letter-spacing:-2px;color:#1a1a2e;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
       </div>
     </div>
-    <div class="dark">
+    <div class="preview dark">
       <div class="logo">
-        <span style="font-family:{css};font-weight:{weight};font-size:{size}px;letter-spacing:-2px;color:#fff;font-style:normal;line-height:1">stackmind</span>
-        <svg width="{size//4}" height="{size//4}" viewBox="0 0 20 20" style="margin-left:2px;flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Space Grotesk', sans-serif;font-weight:700;font-size:72px;letter-spacing:-2px;color:#fff;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
       </div>
     </div>
   </div>
 </div>
-"""
-
-html += '</div><p class="footer">StackMind © 2026</p></body></html>'
-
-with open('index.html', 'w') as f:
-    f.write(html)
-print("Clean index.html written")
-PYEOF
+<div class="card">
+  <div class="card-head"><span class="name" style="font-family:'Syne', sans-serif;font-weight:800">Syne</span><span class="tag">expressive bold</span></div>
+  <div class="preview-row">
+    <div class="preview light">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="84" height="84" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Syne', sans-serif;font-weight:800;font-size:76px;letter-spacing:-2px;color:#1a1a2e;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+    <div class="preview dark">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="84" height="84" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Syne', sans-serif;font-weight:800;font-size:76px;letter-spacing:-2px;color:#fff;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card">
+  <div class="card-head"><span class="name" style="font-family:'Inter', sans-serif;font-weight:800">Inter</span><span class="tag">clean standard</span></div>
+  <div class="preview-row">
+    <div class="preview light">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="75" height="75" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Inter', sans-serif;font-weight:800;font-size:68px;letter-spacing:-2px;color:#1a1a2e;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+    <div class="preview dark">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="75" height="75" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Inter', sans-serif;font-weight:800;font-size:68px;letter-spacing:-2px;color:#fff;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card">
+  <div class="card-head"><span class="name" style="font-family:'DM Sans', sans-serif;font-weight:700">DM Sans</span><span class="tag">playful geo</span></div>
+  <div class="preview-row">
+    <div class="preview light">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="82" height="82" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'DM Sans', sans-serif;font-weight:700;font-size:74px;letter-spacing:-2px;color:#1a1a2e;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+    <div class="preview dark">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="82" height="82" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'DM Sans', sans-serif;font-weight:700;font-size:74px;letter-spacing:-2px;color:#fff;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card">
+  <div class="card-head"><span class="name" style="font-family:'Sora', sans-serif;font-weight:700">Sora</span><span class="tag">elegant round</span></div>
+  <div class="preview-row">
+    <div class="preview light">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="77" height="77" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Sora', sans-serif;font-weight:700;font-size:70px;letter-spacing:-2px;color:#1a1a2e;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+    <div class="preview dark">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="77" height="77" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Sora', sans-serif;font-weight:700;font-size:70px;letter-spacing:-2px;color:#fff;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card">
+  <div class="card-head"><span class="name" style="font-family:'Plus Jakarta Sans', sans-serif;font-weight:700">Plus Jakarta Sans</span><span class="tag">balanced</span></div>
+  <div class="preview-row">
+    <div class="preview light">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:72px;letter-spacing:-2px;color:#1a1a2e;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+    <div class="preview dark">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:72px;letter-spacing:-2px;color:#fff;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card">
+  <div class="card-head"><span class="name" style="font-family:'Manrope', sans-serif;font-weight:800">Manrope</span><span class="tag">geo modern</span></div>
+  <div class="preview-row">
+    <div class="preview light">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="82" height="82" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Manrope', sans-serif;font-weight:800;font-size:74px;letter-spacing:-2px;color:#1a1a2e;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+    <div class="preview dark">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="82" height="82" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Manrope', sans-serif;font-weight:800;font-size:74px;letter-spacing:-2px;color:#fff;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card">
+  <div class="card-head"><span class="name" style="font-family:'Outfit', sans-serif;font-weight:700">Outfit</span><span class="tag">minimal clean</span></div>
+  <div class="preview-row">
+    <div class="preview light">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="82" height="82" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Outfit', sans-serif;font-weight:700;font-size:74px;letter-spacing:-2px;color:#1a1a2e;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+    <div class="preview dark">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="82" height="82" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Outfit', sans-serif;font-weight:700;font-size:74px;letter-spacing:-2px;color:#fff;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card">
+  <div class="card-head"><span class="name" style="font-family:'Schibsted Grotesk', sans-serif;font-weight:800">Schibsted Grotesk</span><span class="tag">strong char</span></div>
+  <div class="preview-row">
+    <div class="preview light">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Schibsted Grotesk', sans-serif;font-weight:800;font-size:72px;letter-spacing:-2px;color:#1a1a2e;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+    <div class="preview dark">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Schibsted Grotesk', sans-serif;font-weight:800;font-size:72px;letter-spacing:-2px;color:#fff;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="card">
+  <div class="card-head"><span class="name" style="font-family:'Geist Mono', monospace;font-weight:700">Geist Mono</span><span class="tag">dev code</span></div>
+  <div class="preview-row">
+    <div class="preview light">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="62" height="62" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Geist Mono', monospace;font-weight:700;font-size:56px;letter-spacing:-2px;color:#1a1a2e;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+    <div class="preview dark">
+      <div class="logo">
+        <span class="stack-icon"><svg xmlns="http://www.w3.org/2000/svg" width="62" height="62" viewBox="0 0 80 80">
+  <rect x="4" y="52" width="32" height="24" rx="3" fill="#596cf3" opacity="0.35"/>
+  <rect x="16" y="28" width="36" height="24" rx="3" fill="#596cf3" opacity="0.6"/>
+  <rect x="32" y="4" width="40" height="24" rx="3" fill="#596cf3"/>
+</svg></span>
+        <span style="font-family:'Geist Mono', monospace;font-weight:700;font-size:56px;letter-spacing:-2px;color:#fff;font-style:normal;line-height:1">stackmind</span>
+        <svg width="14" height="14" viewBox="0 0 20 20" style="flex-shrink:0"><circle cx="10" cy="14" r="6" fill="#596cf3"/></svg>
+      </div>
+    </div>
+  </div>
+</div>
+</div><p class="footer">StackMind © 2026</p></body></html>
